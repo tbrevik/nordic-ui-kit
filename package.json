@@ -1,23 +1,32 @@
 {
   "name": "@tbrevik/nordic-ui-kit",
-  "version": "0.1.0",
-  "description": "Product-agnostic Nordic UI design tokens, accessibility base layer, and persona presets for independent web apps.",
+  "version": "0.2.0",
+  "description": "Product-agnostic Nordic UI design tokens, accessibility base layer, persona presets, and optional host/embedded iframe bridge for independent web apps.",
   "license": "MIT",
   "type": "module",
+  "scripts": {
+    "test": "node --test js/host-bridge.test.js"
+  },
   "sideEffects": [
     "css/**/*.css"
   ],
   "exports": {
     "./tokens.css": "./css/tokens.css",
     "./base.css": "./css/base.css",
+    "./embedded.css": "./css/embedded.css",
     "./presets/wallboard.css": "./css/presets/wallboard.css",
     "./presets/fintech.css": "./css/presets/fintech.css",
     "./presets/playful.css": "./css/presets/playful.css",
     "./presets/tabletop.css": "./css/presets/tabletop.css",
-    "./presets/sanctuary.css": "./css/presets/sanctuary.css"
+    "./presets/sanctuary.css": "./css/presets/sanctuary.css",
+    "./host-bridge": {
+      "types": "./js/host-bridge.d.ts",
+      "import": "./js/host-bridge.js"
+    }
   },
   "files": [
     "css",
+    "js",
     "DESIGN_SYSTEM.md",
     "README.md",
     "LICENSE"
@@ -27,6 +36,7 @@
     "css-variables",
     "tailwind-v4",
     "nordic-ui",
-    "accessibility"
+    "accessibility",
+    "iframe-bridge"
   ]
 }

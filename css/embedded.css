@@ -1,0 +1,11 @@
+/*
+ * @tbrevik/nordic-ui-kit — Embedded Shell Helpers (v0.2.0)
+ *
+ * Opt-in utility classes that activate only when an app runs inside a
+ * host shell (`document.documentElement.dataset.embedded === 'true'`).
+ * Completely inert when the app runs standalone.
+ */
+
+[data-embedded='true'] .nui-hide-when-embedded {
+  display: none !important;
+}
