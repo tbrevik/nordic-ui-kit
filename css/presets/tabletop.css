@@ -1,0 +1,38 @@
+/*
+ * Archetype Preset: Tabletop / Interactive Game Chrome
+ * Warm linen & mahogany atmosphere with crisp ink contrast, teal primary
+ * actions, and high-visibility gold focus rings.
+ */
+
+:root {
+  --nui-font-display: 'Bricolage Grotesque', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --nui-canvas: #F5F1E8;
+  --nui-surface: #FFFDF8;
+  --nui-surface-muted: #EAE3D5;
+  --nui-border: rgba(30, 41, 35, 0.16);
+  --nui-border-strong: #3D2E22;
+  --nui-ink: #1A2420;
+  --nui-ink-muted: #4A5852;
+  --nui-accent: #0F766E;
+  --nui-accent-hover: #0D655E;
+  --nui-focus-ring: #F5C42F;
+
+  --nui-radius-control: 0.75rem;
+  --nui-radius-card: 1rem;
+  --nui-touch-min: 44px;
+}
+
+:root.dark,
+:root[data-theme='dark'] {
+  --nui-canvas: #121716;
+  --nui-surface: #19211F;
+  --nui-surface-muted: #2A3532;
+  --nui-border: rgba(243, 239, 230, 0.14);
+  --nui-border-strong: #4A5D58;
+  --nui-ink: #F3EFE6;
+  --nui-ink-muted: #A8B5AF;
+  --nui-accent: #38C6B6;
+  --nui-accent-hover: #2BB0A1;
+  --nui-focus-ring: #F5C42F;
+}

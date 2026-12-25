@@ -1,0 +1,26 @@
+/*
+ * Archetype Preset: Wallboard / Ambient Dashboard
+ * Airy layout, frosted-glass surfaces over wallpapers, Fjord Teal accent,
+ * optimized for 2-meter wall-mounted touch legibility.
+ */
+
+:root {
+  --nui-surface-glass: rgba(255, 255, 255, 0.92);
+  --nui-border: rgba(226, 232, 240, 0.92);
+  --nui-accent: #0F766E;
+  --nui-accent-hover: #115E59;
+  --nui-radius-card: 0.75rem;
+  --nui-radius-control: 0.5rem;
+  --nui-touch-min: 44px;
+}
+
+:root.dark,
+:root[data-theme='dark'] {
+  --nui-canvas: #0B111A;
+  --nui-surface: #131B26;
+  --nui-surface-glass: rgba(19, 27, 38, 0.88);
+  --nui-surface-muted: #1E293B;
+  --nui-border: rgba(30, 41, 59, 0.95);
+  --nui-accent: #2DD4BF;
+  --nui-accent-hover: #14B8A6;
+}

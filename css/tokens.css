@@ -1,0 +1,78 @@
+/*
+ * @tbrevik/nordic-ui-kit — Core Semantic Design Tokens (v0.1.0)
+ *
+ * Product-agnostic Nordic neutral foundation for independent web applications.
+ * Supports both `.dark` class and `[data-theme="dark"]` attribute toggling.
+ * Pair with an optional archetype preset (`./presets/*.css`) to adapt accent,
+ * warmth, density, and touch ergonomics to a specific product audience.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --nui-font-display: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --nui-font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --nui-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Neutral Surfaces & Ink (Warm Nordic Light) */
+  --nui-canvas: #F7F6F2;
+  --nui-surface: #FFFFFF;
+  --nui-surface-glass: rgba(255, 255, 255, 0.90);
+  --nui-surface-muted: #F1F2EE;
+  --nui-border: rgba(15, 23, 42, 0.09);
+  --nui-border-strong: #CBD5E1;
+  --nui-ink: #0F172A;
+  --nui-ink-muted: #64748B;
+
+  /* Brand / Primary Accent (Nordic Fjord Teal default — override per preset) */
+  --nui-accent: #0F766E;
+  --nui-accent-hover: #115E59;
+  --nui-accent-soft: rgba(15, 118, 110, 0.10);
+  --nui-focus-ring: var(--nui-accent);
+
+  /* Semantic Status */
+  --nui-success: #059669;
+  --nui-warning: #D97706;
+  --nui-danger: #DC2626;
+  --nui-info: #0284C7;
+
+  /* Geometry, Ergonomics & Motion */
+  --nui-radius-control: 0.75rem;
+  --nui-radius-card: 1rem;
+  --nui-radius-modal: 1.25rem;
+  --nui-touch-min: 44px;
+  --nui-scrim: rgba(11, 17, 26, 0.55);
+  --nui-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --nui-duration-fast: 150ms;
+  --nui-duration-base: 220ms;
+}
+
+:root.dark,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Neutral Surfaces & Ink (Deep Nordic Slate) */
+  --nui-canvas: #0C0E11;
+  --nui-surface: #14171D;
+  --nui-surface-glass: rgba(19, 25, 34, 0.88);
+  --nui-surface-muted: #1E242E;
+  --nui-border: rgba(255, 255, 255, 0.09);
+  --nui-border-strong: #334155;
+  --nui-ink: #F1F5F9;
+  --nui-ink-muted: #94A3B8;
+
+  /* Brand / Primary Accent */
+  --nui-accent: #2DD4BF;
+  --nui-accent-hover: #14B8A6;
+  --nui-accent-soft: rgba(45, 212, 191, 0.14);
+  --nui-focus-ring: var(--nui-accent);
+
+  /* Semantic Status */
+  --nui-success: #34D399;
+  --nui-warning: #FBBF24;
+  --nui-danger: #F87171;
+  --nui-info: #38BDF8;
+
+  --nui-scrim: rgba(5, 8, 13, 0.68);
+}

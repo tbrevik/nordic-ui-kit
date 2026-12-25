@@ -1,0 +1,30 @@
+/*
+ * Archetype Preset: Fintech / Calm Personal Finance
+ * High data density, crisp 1px hairline borders, Nordic Pine Emerald accent.
+ */
+
+:root {
+  --nui-canvas: #F7F6F2;
+  --nui-surface: #FFFFFF;
+  --nui-surface-muted: #F1F5F9;
+  --nui-border: rgba(15, 23, 42, 0.08);
+  --nui-border-strong: #CBD5E1;
+  --nui-accent: #065F46;
+  --nui-accent-hover: #047857;
+  --nui-accent-soft: rgba(6, 95, 70, 0.10);
+  --nui-radius-card: 1rem;
+  --nui-radius-control: 0.75rem;
+  --nui-touch-min: 40px;
+}
+
+:root.dark,
+:root[data-theme='dark'] {
+  --nui-canvas: #0C0E11;
+  --nui-surface: #14171D;
+  --nui-surface-muted: #1E242E;
+  --nui-border: rgba(255, 255, 255, 0.09);
+  --nui-border-strong: #334155;
+  --nui-accent: #34D399;
+  --nui-accent-hover: #10B981;
+  --nui-accent-soft: rgba(52, 211, 153, 0.14);
+}

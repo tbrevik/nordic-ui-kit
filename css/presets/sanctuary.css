@@ -1,0 +1,51 @@
+/*
+ * Archetype Preset: Sanctuary / Serene Evening-First
+ * Dark-first warm espresso surfaces with amber candlelight & sage accents,
+ * and a high-contrast warm paper daylight mode (`[data-theme="light"]`).
+ */
+
+:root {
+  color-scheme: dark;
+
+  --nui-font-display: 'Outfit', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  --nui-font-sans: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+
+  --nui-canvas: #141210;
+  --nui-surface: #1B1815;
+  --nui-surface-glass: rgba(20, 18, 16, 0.88);
+  --nui-surface-muted: #231E19;
+  --nui-border: rgba(235, 222, 205, 0.12);
+  --nui-border-strong: rgba(235, 222, 205, 0.24);
+  --nui-ink: #F5EFE6;
+  --nui-ink-muted: #9E9387;
+  --nui-accent: #D69E5C;
+  --nui-accent-hover: #E1AE72;
+  --nui-accent-soft: rgba(214, 158, 92, 0.14);
+  --nui-focus-ring: #D69E5C;
+  --nui-success: #7FA38D;
+  --nui-danger: #A84E38;
+
+  --nui-radius-control: 0.75rem;
+  --nui-radius-card: 1.25rem;
+  --nui-radius-modal: 1.5rem;
+  --nui-touch-min: 44px;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --nui-canvas: #FAF6EF;
+  --nui-surface: #F2EAE0;
+  --nui-surface-glass: rgba(250, 246, 239, 0.92);
+  --nui-surface-muted: #E8DED0;
+  --nui-border: rgba(38, 30, 22, 0.14);
+  --nui-border-strong: rgba(38, 30, 22, 0.28);
+  --nui-ink: #1E1A16;
+  --nui-ink-muted: #5C5248;
+  --nui-accent: #B8732A;
+  --nui-accent-hover: #9E5F1E;
+  --nui-accent-soft: rgba(184, 115, 42, 0.12);
+  --nui-focus-ring: #8C5115;
+  --nui-success: #21523A;
+  --nui-danger: #8F2D1B;
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@tbrevik/nordic-ui-kit",
+  "version": "0.1.0",
+  "description": "Product-agnostic Nordic UI design tokens, accessibility base layer, and persona presets for independent web apps.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "css/**/*.css"
+  ],
+  "exports": {
+    "./tokens.css": "./css/tokens.css",
+    "./base.css": "./css/base.css",
+    "./presets/wallboard.css": "./css/presets/wallboard.css",
+    "./presets/fintech.css": "./css/presets/fintech.css",
+    "./presets/playful.css": "./css/presets/playful.css",
+    "./presets/tabletop.css": "./css/presets/tabletop.css",
+    "./presets/sanctuary.css": "./css/presets/sanctuary.css"
+  },
+  "files": [
+    "css",
+    "DESIGN_SYSTEM.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "design-tokens",
+    "css-variables",
+    "tailwind-v4",
+    "nordic-ui",
+    "accessibility"
+  ]
+}
